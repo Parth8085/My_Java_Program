@@ -1,0 +1,10 @@
+package com.Java.Exec;
+
+public class Nested_Excep {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
